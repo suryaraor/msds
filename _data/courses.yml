@@ -71,7 +71,7 @@
   kind: core
   about: Programming, testing and debugging in Python, common data structures, and practical analysis of algorithms.
   topics: [Python, Testing & debugging, Stacks & queues, Hash tables, Trees, Graphs, Algorithm analysis]
-- slug: dgm
+- slug: adgm
   title: Advances in Deep Generative Models
   short: Deep Generative Models
   instructor: Qiang Liu

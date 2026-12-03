@@ -14,7 +14,7 @@ Live at **https://suryarao.in/msds/**. GitHub Pages builds it with Jekyll; there
 | 7 | Advanced Predictive Models for Complex Data | [/msds/apm](https://suryarao.in/msds/apm/) |
 | 8 | AI In Healthcare | [/msds/aih](https://suryarao.in/msds/aih/) |
 | 9 | Data Structures and Algorithms | [/msds/dsa](https://suryarao.in/msds/dsa/) |
-| 10 | Advances in Deep Generative Models | [/msds/dgm](https://suryarao.in/msds/dgm/) |
+| 10 | Advances in Deep Generative Models | [/msds/adgm](https://suryarao.in/msds/adgm/) |
 
 ## Adding notes
 

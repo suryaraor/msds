@@ -1,8 +1,8 @@
 ---
 layout: course
-slug: dgm
+slug: adgm
 title: "Advances in Deep Generative Models"
-permalink: /dgm/
+permalink: /adgm/
 ---
 
 ## Key concepts
