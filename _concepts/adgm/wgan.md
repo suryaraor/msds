@@ -18,7 +18,7 @@ The critic $$f$$ must be 1-Lipschitz.
 
 ## The classic toy case
 
-Real data sits at 0 and the generator at $$\theta$$. For any $$\theta \ne 0$$ the supports don't overlap, so $$\mathrm{JSD} = \log 2$$ whatever $$\theta$$ is, and its gradient is zero. $$W = |\theta|$$ still says which way to move.
+Real data sits at 0 and the generator at $$\theta$$. For any $$\theta \ne 0$$ the supports don't overlap, so $$\mathrm{JSD} = \log 2$$ whatever $$\theta$$ is, and its gradient is zero. $$W = \lvert\theta\rvert$$ still says which way to move.
 
 ## Keeping the critic Lipschitz
 
