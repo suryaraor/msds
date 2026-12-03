@@ -1,8 +1,8 @@
 ---
 layout: course
-slug: dsa
+slug: ds
 title: "Data Structures and Algorithms"
-permalink: /dsa/
+permalink: /ds/
 ---
 
 ## Key concepts

@@ -13,7 +13,7 @@ Live at **https://suryarao.in/msds/**. GitHub Pages builds it with Jekyll; there
 | 6 | Principles of Data Science | [/msds/pds](https://suryarao.in/msds/pds/) |
 | 7 | Advanced Predictive Models for Complex Data | [/msds/apm](https://suryarao.in/msds/apm/) |
 | 8 | AI In Healthcare | [/msds/aih](https://suryarao.in/msds/aih/) |
-| 9 | Data Structures and Algorithms | [/msds/dsa](https://suryarao.in/msds/dsa/) |
+| 9 | Data Structures and Algorithms | [/msds/ds](https://suryarao.in/msds/ds/) |
 | 10 | Advances in Deep Generative Models | [/msds/adgm](https://suryarao.in/msds/adgm/) |
 
 ## Adding notes

@@ -63,7 +63,7 @@
   kind: elective-ml
   about: Health IT systems and clinical coding standards, and AI applied to drug discovery, medical imaging and explainable risk prediction, along with ethics.
   topics: [Health IT & EHRs, Clinical coding standards, Drug discovery, Medical imaging, Explainable risk prediction, AI ethics]
-- slug: dsa
+- slug: ds
   title: Data Structures and Algorithms
   short: Data Structures & Algorithms
   instructor: Calvin Lin
