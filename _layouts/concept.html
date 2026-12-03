@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign c = site.data.courses | where: "slug", page.course | first %}
+{% assign sib = site.concepts | where: "course", page.course | sort: "n" %}
+{% assign course_url = '/' | append: page.course | append: '/' | relative_url %}
+<section class="course-hero concept-hero">
+  <div class="wrap">
+    <a class="crumb" href="{{ course_url }}">← {{ c.title }}</a>
+    <div class="course-num">Key concept {{ page.n }} of {{ sib.size }}</div>
+    <h1>{{ page.title }}</h1>
+    {% if page.gist %}<p class="gist">{{ page.gist }}</p>{% endif %}
+    <div class="course-meta"><span class="url">suryarao.in/msds/{{ page.course }}/{{ page.slug }}</span></div>
+  </div>
+</section>
+<main class="wrap course-body">
+  <aside class="about">
+    <h2>{{ c.short }}</h2>
+    <ol class="concept-list">
+      {% for k in sib %}<li{% if k.slug == page.slug %} class="on"{% endif %}><a href="{{ k.url | relative_url }}"><span>{% if k.n < 10 %}0{% endif %}{{ k.n }}</span>{{ k.title }}</a></li>{% endfor %}
+    </ol>
+  </aside>
+  <article class="notes">
+    {% if page.source_url %}<a class="source" href="{{ page.source_url }}" target="_blank" rel="noopener"><small>Read it in the magazine</small>{{ page.source_label }} →</a>{% endif %}
+    {{ content }}
+  </article>
+</main>
+{% assign pi = page.n | minus: 2 %}{% assign ni = page.n %}
+<nav class="wrap pager">
+  {% if page.n > 1 %}{% assign p = sib[pi] %}<a class="prev" href="{{ p.url | relative_url }}"><small>← Previous concept</small>{{ p.title }}</a>{% else %}<a class="prev" href="{{ course_url }}"><small>← Back to</small>{{ c.short }}</a>{% endif %}
+  {% if ni < sib.size %}{% assign n = sib[ni] %}<a class="next" href="{{ n.url | relative_url }}"><small>Next concept →</small>{{ n.title }}</a>{% else %}<a class="next" href="{{ course_url }}"><small>Back to →</small>{{ c.short }}</a>{% endif %}
+</nav>

@@ -18,7 +18,8 @@ Live at **https://suryarao.in/msds/**. GitHub Pages builds it with Jekyll; there
 
 ## Adding notes
 
-Edit `courses/<slug>.md`. It is plain Markdown under four headings (Key concepts, Notes, Thoughts & takeaways, Resources); delete each `Nothing here yet.` line when you fill that section.
+- **Course notes:** edit `courses/<slug>.md`. It's plain Markdown under three headings (Notes, Thoughts & takeaways, Resources); delete each `Nothing here yet.` line when you fill that section.
+- **Key concepts:** each course has 20, one file each in `_concepts/<course>/<concept>.md`, served at `suryarao.in/msds/<course>/<concept>` (e.g. [/msds/adgm/mle](https://suryarao.in/msds/adgm/mle/)). The labels on the course page come from these files, ordered by `n:` in the front matter. To add or rename a concept, copy a file and change `n`, `slug`, `title`, `gist` and `permalink`. `source_label` / `source_url` (optional) add a "Read it in the magazine" button; the ADGM ones open the exact DEEP/GEN page.
 Math works with `$inline$` and `$$display$$` (MathJax). Put images next to the notes, e.g. `courses/img/ml-svm.png`.
 
 Course facts (instructor, summary, topics, order) live in `_data/courses.yml`. The order there is the order on the home page and the prev/next links.

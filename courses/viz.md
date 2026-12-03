@@ -5,10 +5,6 @@ title: "Data Exploration, Visualization, and Foundations of Unsupervised Learnin
 permalink: /viz/
 ---
 
-## Key concepts
-
-<p class="empty">Nothing here yet.</p>
-
 ## Notes
 
 <p class="empty">Nothing here yet.</p>

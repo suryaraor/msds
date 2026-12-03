@@ -5,10 +5,6 @@ title: "Probability and Simulation-Based Inference for Data Science"
 permalink: /prob/
 ---
 
-## Key concepts
-
-<p class="empty">Nothing here yet.</p>
-
 ## Notes
 
 <p class="empty">Nothing here yet.</p>

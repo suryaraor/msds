@@ -25,6 +25,9 @@ layout: default
     <p class="muted small">Summary from the UT Austin MSDS curriculum page.</p>
   </aside>
   <article class="notes">
+    {% assign concepts = site.concepts | where: "course", page.slug | sort: "n" %}
+    <h2 id="key-concepts">Key concepts</h2>
+    {% if concepts.size > 0 %}<ul class="labels">{% for k in concepts %}<li><a href="{{ k.url | relative_url }}" title="{{ k.gist | escape }}"><span>{% if k.n < 10 %}0{% endif %}{{ k.n }}</span>{{ k.title }}</a></li>{% endfor %}</ul>{% else %}<p class="empty">Nothing here yet.</p>{% endif %}
     {{ content }}
   </article>
 </main>

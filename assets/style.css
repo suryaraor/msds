@@ -126,3 +126,22 @@ a:hover { color: #9a4600; }
   .num { font-size: 1.5rem; }
   .topnav { display: none; }
 }
+
+/* key-concept labels on course pages */
+.labels { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 8px; font-family: "Libre Franklin", system-ui, sans-serif; }
+.labels a { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; color: var(--charcoal); background: var(--white); border: 1px solid var(--limestone); border-radius: 99px; padding: 5px 13px 5px 5px; font-size: .88rem; font-weight: 600; transition: border-color .12s, background .12s; }
+.labels a span { background: var(--burnt-orange); color: var(--white); border-radius: 99px; font-size: .7rem; font-weight: 700; min-width: 26px; height: 22px; display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; }
+.labels a:hover { border-color: var(--burnt-orange); background: #fff4ea; color: var(--burnt-orange); }
+
+/* concept pages */
+.gist { font-family: "Source Serif 4", Georgia, serif; font-size: 1.15rem; color: #e9e7e1; max-width: 720px; margin: 0 0 14px; }
+.concept-list { list-style: none; padding: 0; margin: 0; font-size: .86rem; }
+.concept-list a { display: flex; gap: 8px; padding: 4px 6px; border-radius: 4px; text-decoration: none; color: var(--charcoal); line-height: 1.3; }
+.concept-list a span { color: var(--burnt-orange); font-weight: 700; min-width: 20px; }
+.concept-list a:hover { background: var(--white); }
+.concept-list li.on a { background: var(--burnt-orange); color: var(--white); }
+.concept-list li.on a span { color: var(--white); }
+.source { display: inline-flex; flex-direction: column; text-decoration: none; font-family: "Libre Franklin", sans-serif; font-weight: 700; color: var(--white); background: var(--burnt-orange); border-radius: 6px; padding: 10px 16px; margin-bottom: 22px; }
+.source small { font-weight: 500; opacity: .9; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
+.source:hover { background: #9a4600; color: var(--white); }
+.notes mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }

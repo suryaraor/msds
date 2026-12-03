@@ -5,10 +5,6 @@ title: "Deep Learning"
 permalink: /dl/
 ---
 
-## Key concepts
-
-<p class="empty">Nothing here yet.</p>
-
 ## Notes
 
 <p class="empty">Nothing here yet.</p>

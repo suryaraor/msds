@@ -9,3 +9,6 @@ kramdown:
   input: GFM
 exclude:
   - README.md
+collections:
+  concepts:
+    output: true

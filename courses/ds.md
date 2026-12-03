@@ -5,10 +5,6 @@ title: "Data Structures and Algorithms"
 permalink: /ds/
 ---
 
-## Key concepts
-
-<p class="empty">Nothing here yet.</p>
-
 ## Notes
 
 <p class="empty">Nothing here yet.</p>
