@@ -1,0 +1,42 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">The University of Texas at Austin · 2024–2026</p>
+    <h1>Master of Science in<br><span>Data Science</span></h1>
+    <p class="lede">My notes, concepts and thoughts from the online MSDS program, run jointly by the Department of Statistics &amp; Data Science and the Department of Computer Science.</p>
+    <dl class="stats">
+      <div><dt>10</dt><dd>courses completed</dd></div>
+      <div><dt>30</dt><dd>credit hours</dd></div>
+      <div><dt>2</dt><dd>departments: Stats &amp; CS</dd></div>
+    </dl>
+  </div>
+</section>
+<main class="wrap">
+  <h2 class="section-title">The courses, in the order I took them</h2>
+  <ol class="courses">
+    {% for c in site.data.courses %}
+    <li>
+      <a class="card" href="{{ '/' | append: c.slug | append: '/' | relative_url }}">
+        <span class="num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+        <span class="card-body">
+          <span class="tag tag-{{ c.kind }}">{{ c.area }}</span>
+          <span class="card-title">{{ c.title }}</span>
+          <span class="card-sub">{{ c.instructor }}</span>
+        </span>
+        <span class="slug">/msds/{{ c.slug }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+
+  <h2 class="section-title">How the program fits together</h2>
+  <div class="structure">
+    <div class="box b-gateway"><h3>Gateway</h3><p>Principles of Data Science, the program's introductory course.</p></div>
+    <div class="box b-core"><h3>Core · 12 credits</h3><p>Probability &amp; Inference, Machine Learning, Regression &amp; Predictive Modeling, Data Structures &amp; Algorithms.</p></div>
+    <div class="box b-stat"><h3>Statistical Modeling electives · 2</h3><p>Data Exploration &amp; Visualization, Advanced Predictive Models.</p></div>
+    <div class="box b-ml"><h3>ML &amp; AI Systems electives · 3</h3><p>Deep Learning, AI in Healthcare, Advances in Deep Generative Models.</p></div>
+  </div>
+  <p class="muted small">Program structure from <a href="https://cdso.utexas.edu/msds">cdso.utexas.edu/msds</a>: 30 credit hours over 10 three-credit courses.</p>
+</main>

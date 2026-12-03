@@ -1,0 +1,81 @@
+# Courses in the order they were taken. `slug` is the short URL: suryarao.in/msds/<slug>
+- slug: viz
+  title: Data Exploration, Visualization, and Foundations of Unsupervised Learning
+  short: Data Viz & Unsupervised Learning
+  instructor: Claus O. Wilke
+  area: Elective · Statistical Modeling & Decision Analytics
+  kind: elective-stat
+  about: Visualization design, programming in R, reproducible reports, data quality and ethics, dimension reduction and clustering.
+  topics: [Visualization design, R & ggplot2, Reproducible reports, Data quality & ethics, Dimension reduction (PCA), Clustering]
+- slug: prob
+  title: Probability and Simulation-Based Inference for Data Science
+  short: Probability & Inference
+  instructor: Jay Bartroff
+  area: Core
+  kind: core
+  about: Foundations of probability, random variables, sampling distributions, confidence intervals, hypothesis testing and estimation theory.
+  topics: [Probability foundations, Random variables, Sampling distributions, Confidence intervals, Hypothesis testing, Estimation theory, Simulation]
+- slug: ml
+  title: Machine Learning
+  short: Machine Learning
+  instructor: Adam Klivans, Qiang Liu
+  area: Core
+  kind: core
+  about: The core algorithms of machine learning and their statistical foundations.
+  topics: [Decision trees, Regression, Boosting, PCA, Bayesian methods, Neural networks]
+- slug: reg
+  title: Foundations of Regression and Predictive Modeling
+  short: Regression & Predictive Modeling
+  instructor: Abhra Sarkar
+  area: Core
+  kind: core
+  about: Linear and multiple regression, Bayesian regression, variable selection, ANOVA, GLMs, and nonparametric and mixed-effects models, for both hypothesis testing and prediction.
+  topics: [Linear & multiple regression, Bayesian regression, Variable selection, ANOVA, Generalized linear models, Nonparametric models, Mixed-effects models]
+- slug: dl
+  title: Deep Learning
+  short: Deep Learning
+  instructor: Philipp Krähenbühl
+  area: Elective · Machine Learning & AI Systems
+  kind: elective-ml
+  about: Designing, training and debugging deep networks in PyTorch.
+  topics: [PyTorch, Training & debugging networks, Computer vision, Sequence modeling, Reinforcement learning, Generative models]
+- slug: pds
+  title: Principles of Data Science
+  short: Principles of Data Science
+  instructor: Roger Peng
+  area: Gateway
+  kind: gateway
+  about: Descriptive, exploratory, inferential, predictive and causal questions, with visualization, exploratory analysis, reproducibility and data wrangling.
+  topics: [Types of data questions, Exploratory data analysis, Visualization, Reproducibility, Git & GitHub, R Markdown, Data wrangling]
+- slug: apm
+  title: Advanced Predictive Models for Complex Data
+  short: Advanced Predictive Models
+  instructor: Catherine Calder, Purnamrita Sarkar
+  area: Elective · Statistical Modeling & Decision Analytics
+  kind: elective-stat
+  about: Models for dependent data, including time series, spatial data and networks.
+  topics: [Time series, State-space models, Spatial data, Gaussian processes, Network data, Matrix methods]
+- slug: aih
+  title: AI In Healthcare
+  short: AI in Healthcare
+  instructor: Ying Ding
+  area: Elective · Machine Learning & AI Systems
+  kind: elective-ml
+  about: Health IT systems and clinical coding standards, and AI applied to drug discovery, medical imaging and explainable risk prediction, along with ethics.
+  topics: [Health IT & EHRs, Clinical coding standards, Drug discovery, Medical imaging, Explainable risk prediction, AI ethics]
+- slug: dsa
+  title: Data Structures and Algorithms
+  short: Data Structures & Algorithms
+  instructor: Calvin Lin
+  area: Core
+  kind: core
+  about: Programming, testing and debugging in Python, common data structures, and practical analysis of algorithms.
+  topics: [Python, Testing & debugging, Stacks & queues, Hash tables, Trees, Graphs, Algorithm analysis]
+- slug: dgm
+  title: Advances in Deep Generative Models
+  short: Deep Generative Models
+  instructor: Qiang Liu
+  area: Elective · Machine Learning & AI Systems
+  kind: elective-ml
+  about: Modern generative models and how to build them in PyTorch or JAX.
+  topics: [Energy-based models, GANs, Autoencoders, Normalizing flows, Diffusion models, Autoregressive language models]

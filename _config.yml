@@ -1,0 +1,11 @@
+title: MSDS Notes
+description: Notes, concepts and thoughts from the Master of Science in Data Science at UT Austin
+author: Surya Rao
+url: https://suryarao.in
+baseurl: /msds
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+  input: GFM
+exclude:
+  - README.md
